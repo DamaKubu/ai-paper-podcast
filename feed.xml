@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Tiny AI Experiments: papers, narrated</title>
+<link>https://damakubu.github.io/ai-paper-podcast/</link>
+<atom:link href="https://damakubu.github.io/ai-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<description>AI and AI-safety research papers read aloud in full by a synthetic voice, so you can listen while you read along. Our own Tiny AI Experiments papers, plus papers we cite, published only under CC BY or with the authors' written permission. References and appendices are skipped and some sections condensed; each episode says what was shortened.</description>
+<language>en</language>
+<lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+<image><url>https://damakubu.github.io/ai-paper-podcast/cover.png</url><title>Tiny AI Experiments: papers, narrated</title><link>https://damakubu.github.io/ai-paper-podcast/</link></image>
+<itunes:author>Tiny AI Experiments</itunes:author>
+<itunes:summary>AI and AI-safety research papers read aloud in full by a synthetic voice, so you can listen while you read along. Our own Tiny AI Experiments papers, plus papers we cite, published only under CC BY or with the authors' written permission. References and appendices are skipped and some sections condensed; each episode says what was shortened.</itunes:summary>
+<itunes:image href="https://damakubu.github.io/ai-paper-podcast/cover.png"/>
+<itunes:category text="Science"><itunes:category text="Natural Sciences"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<item>
+<title>Who's on First: the LLM ladder</title>
+<description>Kundrotas. Who's on First: the LLM ladder. Tiny AI Experiments, 2026. Paper: https://github.com/DamaKubu/whos-on-first-llm-ladder . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Kundrotas. Who's on First: the LLM ladder. Tiny AI Experiments, 2026. Paper: https://github.com/DamaKubu/whos-on-first-llm-ladder . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Kundrotas</itunes:author>
+<link>https://github.com/DamaKubu/whos-on-first-llm-ladder</link>
+<guid isPermaLink="false">ai-paper-podcast-whos_on_first</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v1/whos_on_first.mp3" length="9282524" type="audio/mpeg"/>
+<itunes:duration>0:15:28</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>

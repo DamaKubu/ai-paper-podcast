@@ -1,0 +1,6 @@
+release_audio/
+sources.local.json
+feed.test.xml
+index.test.html
+__pycache__/
+PERMISSION_EMAIL*.md
