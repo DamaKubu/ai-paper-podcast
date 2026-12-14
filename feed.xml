@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Tiny AI Experiments: papers, narrated</title>
+<title>Tiny AI Experiments Podcast</title>
 <link>https://damakubu.github.io/ai-paper-podcast/</link>
 <atom:link href="https://damakubu.github.io/ai-paper-podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <description>AI and AI-safety research papers read aloud in full by a synthetic voice, so you can listen while you read along. Our own Tiny AI Experiments papers, plus papers we cite, published only under CC BY or with the authors' written permission. References and appendices are skipped and some sections condensed; each episode says what was shortened.</description>
 <language>en</language>
 <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
-<image><url>https://damakubu.github.io/ai-paper-podcast/cover.png</url><title>Tiny AI Experiments: papers, narrated</title><link>https://damakubu.github.io/ai-paper-podcast/</link></image>
+<image><url>https://damakubu.github.io/ai-paper-podcast/cover.png</url><title>Tiny AI Experiments Podcast</title><link>https://damakubu.github.io/ai-paper-podcast/</link></image>
 <itunes:author>Tiny AI Experiments</itunes:author>
 <itunes:summary>AI and AI-safety research papers read aloud in full by a synthetic voice, so you can listen while you read along. Our own Tiny AI Experiments papers, plus papers we cite, published only under CC BY or with the authors' written permission. References and appendices are skipped and some sections condensed; each episode says what was shortened.</itunes:summary>
 <itunes:image href="https://damakubu.github.io/ai-paper-podcast/cover.png"/>

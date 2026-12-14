@@ -1,4 +1,4 @@
-# Tiny AI Experiments: papers, narrated
+# Tiny AI Experiments Podcast
 
 AI and AI-safety research papers read aloud by a synthetic voice, as a static GitHub Pages site and a podcast RSS feed.
 
