@@ -15,6 +15,45 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <item>
+<title>Post-training sets behaviour; pretraining leaves a durable preference</title>
+<description>Garbačiauskas, Kundrotas, Claude Opus 5.5. Post-training sets behaviour; pretraining leaves a durable preference. Tiny AI Experiments (Zenodo, doi:10.5281/zenodo.25150392), 2026. Paper: https://github.com/DamaKubu/pretraining-vs-posttraining . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Garbačiauskas, Kundrotas, Claude Opus 5.5. Post-training sets behaviour; pretraining leaves a durable preference. Tiny AI Experiments (Zenodo, doi:10.5281/zenodo.25150392), 2026. Paper: https://github.com/DamaKubu/pretraining-vs-posttraining . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Garbačiauskas, Kundrotas, Claude Opus 5.5</itunes:author>
+<link>https://github.com/DamaKubu/pretraining-vs-posttraining</link>
+<guid isPermaLink="false">ai-paper-podcast-pretraining_vs_posttraining</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/pretraining_vs_posttraining.mp3" length="7444844" type="audio/mpeg"/>
+<itunes:duration>0:12:24</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Pretraining Language Models with Human Preferences</title>
+<description>Tomasz Korbak, Kejian Shi, Angelica Chen, Rasika Bhalerao, Christopher L. Buckley, Jason Phang, Samuel R. Bowman, Ethan Perez. Pretraining Language Models with Human Preferences. ICML 2023. Paper: https://arxiv.org/abs/2302.08582 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Notation-heavy setup slightly tightened. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Tomasz Korbak, Kejian Shi, Angelica Chen, Rasika Bhalerao, Christopher L. Buckley, Jason Phang, Samuel R. Bowman, Ethan Perez. Pretraining Language Models with Human Preferences. ICML 2023. Paper: https://arxiv.org/abs/2302.08582 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Notation-heavy setup slightly tightened. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Tomasz Korbak, Kejian Shi, Angelica Chen, Rasika Bhalerao, Christopher L. Buckley, Jason Phang, Samuel R. Bowman, Ethan Perez</itunes:author>
+<link>https://arxiv.org/abs/2302.08582</link>
+<guid isPermaLink="false">ai-paper-podcast-korbak_pretraining_human_prefs</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/korbak_pretraining_human_prefs.mp3" length="19354364" type="audio/mpeg"/>
+<itunes:duration>0:32:15</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Safety Pretraining: Toward the Next Generation of Safe AI</title>
+<description>Pratyush Maini, Sachin Goyal, Dylan Sam, Alex Robey, Yash Savani, Yiding Jiang, Andy Zou, Matt Fredrikson, Zachary C. Lipton, J. Zico Kolter. Safety Pretraining: Toward the Next Generation of Safe AI. arXiv preprint, 2025. Paper: https://arxiv.org/abs/2504.16980 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Two inconsistencies in the paper itself are read as written (8.4% vs 8.3%; Figure 4 text 20.0% vs chart 23.0%). Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Pratyush Maini, Sachin Goyal, Dylan Sam, Alex Robey, Yash Savani, Yiding Jiang, Andy Zou, Matt Fredrikson, Zachary C. Lipton, J. Zico Kolter. Safety Pretraining: Toward the Next Generation of Safe AI. arXiv preprint, 2025. Paper: https://arxiv.org/abs/2504.16980 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Two inconsistencies in the paper itself are read as written (8.4% vs 8.3%; Figure 4 text 20.0% vs chart 23.0%). Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Pratyush Maini, Sachin Goyal, Dylan Sam, Alex Robey, Yash Savani, Yiding Jiang, Andy Zou, Matt Fredrikson, Zachary C. Lipton, J. Zico Kolter</itunes:author>
+<link>https://arxiv.org/abs/2504.16980</link>
+<guid isPermaLink="false">ai-paper-podcast-maini_safety_pretraining</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/maini_safety_pretraining.mp3" length="23369564" type="audio/mpeg"/>
+<itunes:duration>0:38:57</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Who's on First: the LLM ladder</title>
 <description>Kundrotas. Who's on First: the LLM ladder. Tiny AI Experiments, 2026. Paper: https://github.com/DamaKubu/whos-on-first-llm-ladder . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
 <itunes:summary>Kundrotas. Who's on First: the LLM ladder. Tiny AI Experiments, 2026. Paper: https://github.com/DamaKubu/whos-on-first-llm-ladder . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
@@ -24,6 +63,58 @@
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 <enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v1/whos_on_first.mp3" length="9282524" type="audio/mpeg"/>
 <itunes:duration>0:15:28</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>When the Task Conflicts with the Rule</title>
+<description>Kundrotas. When the Task Conflicts with the Rule. Tiny AI Experiments, 2026. Paper: https://github.com/DamaKubu/llm-rule-crossing . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Kundrotas. When the Task Conflicts with the Rule. Tiny AI Experiments, 2026. Paper: https://github.com/DamaKubu/llm-rule-crossing . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables summarised; figures described briefly. Licence: Our own paper; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Kundrotas</itunes:author>
+<link>https://github.com/DamaKubu/llm-rule-crossing</link>
+<guid isPermaLink="false">ai-paper-podcast-llm_rule_crossing</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/llm_rule_crossing.mp3" length="12038684" type="audio/mpeg"/>
+<itunes:duration>0:20:04</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs</title>
+<description>Jeremy Schlatter, Benjamin Weinstein-Raun, Jeffrey Ladish. Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs. TMLR 2026. Paper: https://arxiv.org/abs/2509.14260 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables 1 and 2 summarised; prompt figures paraphrased; Code and Data section shortened. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Jeremy Schlatter, Benjamin Weinstein-Raun, Jeffrey Ladish. Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs. TMLR 2026. Paper: https://arxiv.org/abs/2509.14260 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Tables 1 and 2 summarised; prompt figures paraphrased; Code and Data section shortened. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Jeremy Schlatter, Benjamin Weinstein-Raun, Jeffrey Ladish</itunes:author>
+<link>https://arxiv.org/abs/2509.14260</link>
+<guid isPermaLink="false">ai-paper-podcast-schlatter_shutdown_resistance</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/schlatter_shutdown_resistance.mp3" length="17087660" type="audio/mpeg"/>
+<itunes:duration>0:35:36</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Large Language Models Often Know When They Are Being Evaluated</title>
+<description>Joe Needham, Giles Edkins, Govind Pimpale, Henning Bartsch, Marius Hobbhahn. Large Language Models Often Know When They Are Being Evaluated. arXiv preprint, 2025. Paper: https://arxiv.org/abs/2505.23836 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Nothing condensed beyond tables and figures; Table 1 given as the overall score range. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Joe Needham, Giles Edkins, Govind Pimpale, Henning Bartsch, Marius Hobbhahn. Large Language Models Often Know When They Are Being Evaluated. arXiv preprint, 2025. Paper: https://arxiv.org/abs/2505.23836 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Nothing condensed beyond tables and figures; Table 1 given as the overall score range. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Joe Needham, Giles Edkins, Govind Pimpale, Henning Bartsch, Marius Hobbhahn</itunes:author>
+<link>https://arxiv.org/abs/2505.23836</link>
+<guid isPermaLink="false">ai-paper-podcast-needham_know_when_evaluated</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/needham_know_when_evaluated.mp3" length="12227372" type="audio/mpeg"/>
+<itunes:duration>0:25:28</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Goal Misgeneralization in Deep Reinforcement Learning</title>
+<description>Lauro Langosco, Jack Koch, Lee Sharkey, Jacob Pfau, Laurent Orseau, David Krueger. Goal Misgeneralization in Deep Reinforcement Learning. ICML 2022. Paper: https://arxiv.org/abs/2105.14111 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Contributions section skipped; Table 1 reduced to final probabilities; related-work example lists shortened. Uses the arXiv author list. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</description>
+<itunes:summary>Lauro Langosco, Jack Koch, Lee Sharkey, Jacob Pfau, Laurent Orseau, David Krueger. Goal Misgeneralization in Deep Reinforcement Learning. ICML 2022. Paper: https://arxiv.org/abs/2105.14111 . Narrated with a synthetic voice; references/appendices skipped; some sections condensed. Contributions section skipped; Table 1 reduced to final probabilities; related-work example lists shortened. Uses the arXiv author list. Licence: Paper licensed CC BY 4.0; narration CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</itunes:summary>
+<itunes:author>Lauro Langosco, Jack Koch, Lee Sharkey, Jacob Pfau, Laurent Orseau, David Krueger</itunes:author>
+<link>https://arxiv.org/abs/2105.14111</link>
+<guid isPermaLink="false">ai-paper-podcast-langosco_goal_misgeneralization</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://github.com/DamaKubu/ai-paper-podcast/releases/download/audio-v2/langosco_goal_misgeneralization.mp3" length="15639020" type="audio/mpeg"/>
+<itunes:duration>0:32:35</itunes:duration>
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 </item>

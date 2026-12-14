@@ -41,13 +41,13 @@
       "arxiv": null,
       "link": "https://github.com/DamaKubu/pretraining-vs-posttraining",
       "licence": "own",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "pretraining_vs_posttraining.mp3",
       "bytes": 7444844,
       "duration": "0:12:24",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Tables summarised; figures described briefly.",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "qi_finetuning_compromises_safety",
@@ -95,13 +95,13 @@
       "arxiv": "2302.08582",
       "link": "https://arxiv.org/abs/2302.08582",
       "licence": "CC-BY-4.0",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "korbak_pretraining_human_prefs.mp3",
       "bytes": 19354364,
       "duration": "0:32:15",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Notation-heavy setup slightly tightened.",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "maini_safety_pretraining",
@@ -113,13 +113,13 @@
       "arxiv": "2504.16980",
       "link": "https://arxiv.org/abs/2504.16980",
       "licence": "CC-BY-4.0",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "maini_safety_pretraining.mp3",
       "bytes": 23369564,
       "duration": "0:38:57",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Two inconsistencies in the paper itself are read as written (8.4% vs 8.3%; Figure 4 text 20.0% vs chart 23.0%).",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "eldan_li_tinystories",
@@ -167,13 +167,13 @@
       "arxiv": null,
       "link": "https://github.com/DamaKubu/llm-rule-crossing",
       "licence": "own",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "llm_rule_crossing.mp3",
       "bytes": 12038684,
       "duration": "0:20:04",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Tables summarised; figures described briefly.",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "schlatter_shutdown_resistance",
@@ -185,13 +185,13 @@
       "arxiv": "2509.14260",
       "link": "https://arxiv.org/abs/2509.14260",
       "licence": "CC-BY-4.0",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "schlatter_shutdown_resistance.mp3",
       "bytes": 17087660,
       "duration": "0:35:36",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Tables 1 and 2 summarised; prompt figures paraphrased; Code and Data section shortened.",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "meinke_incontext_scheming",
@@ -239,13 +239,13 @@
       "arxiv": "2505.23836",
       "link": "https://arxiv.org/abs/2505.23836",
       "licence": "CC-BY-4.0",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "needham_know_when_evaluated.mp3",
       "bytes": 12227372,
       "duration": "0:25:28",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Nothing condensed beyond tables and figures; Table 1 given as the overall score range.",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "langosco_goal_misgeneralization",
@@ -257,13 +257,13 @@
       "arxiv": "2105.14111",
       "link": "https://arxiv.org/abs/2105.14111",
       "licence": "CC-BY-4.0",
-      "status": "pending_user_review",
+      "status": "published",
       "file": "langosco_goal_misgeneralization.mp3",
       "bytes": 15639020,
       "duration": "0:32:35",
-      "pub_date": null,
+      "pub_date": "2026-12-14",
       "note": "Contributions section skipped; Table 1 reduced to final probabilities; related-work example lists shortened. Uses the arXiv author list.",
-      "release": null
+      "release": "audio-v2"
     },
     {
       "id": "cloud_subliminal_learning",
