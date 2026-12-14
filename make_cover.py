@@ -25,7 +25,6 @@ def main():
     draw.text((MARGIN, 700), "Tiny AI", font=big, fill=INK)
     draw.text((MARGIN, 1080), "Experiments", font=big, fill=INK)
     draw.text((MARGIN, 1560), "Podcast", font=medium, fill=SLATE)
-    draw.text((MARGIN, 1820), "research, read aloud", font=medium, fill=SLATE)
     draw_waveform(draw)
     draw.line([MARGIN, 2700, SIZE - MARGIN, 2700], fill=(213, 221, 225), width=8)
     image.save(OUTPUT, optimize=True)
